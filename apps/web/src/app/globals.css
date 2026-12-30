@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+:root {
+  --bg-dark: #08090d;
+  --bg-surface: #0e111a;
+  --bg-card: rgba(17, 21, 32, 0.75);
+  --bg-card-hover: rgba(24, 30, 46, 0.9);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-glow: rgba(139, 92, 246, 0.3);
+  --accent-purple: #8b5cf6;
+  --accent-blue: #3b82f6;
+  --accent-fire: #ff453a;
+  --accent-cuan: #00e676;
+  --text-main: #f8fafc;
+  --text-sub: #94a3b8;
+  --text-muted: #64748b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Reset default browser HTML elements so they never look unstyled */
+button {
+  font-family: inherit;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  margin: 0;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+input, select, textarea {
+  font-family: inherit;
+  outline: none;
+  color: inherit;
+}
+
+/* Custom Design System Utilities */
+.glass-panel {
+  background: rgba(14, 18, 28, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1rem;
+}
+
+.glass-panel-glow {
+  background: rgba(18, 22, 36, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(139, 92, 246, 0.35);
+  box-shadow: 0 0 25px -5px rgba(139, 92, 246, 0.15);
+}
+
+.glass-card {
+  background: rgba(17, 21, 33, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 0.875rem;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card:hover {
+  background: rgba(25, 31, 49, 0.85);
+  border-color: rgba(139, 92, 246, 0.4);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+}
+
+.glow-btn-fire {
+  background: linear-gradient(135deg, #ff453a 0%, #ff7a00 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 15px -2px rgba(255, 69, 58, 0.4);
+  transition: all 0.2s ease;
+}
+
+.glow-btn-fire:hover {
+  box-shadow: 0 6px 22px 0 rgba(255, 69, 58, 0.6);
+  transform: translateY(-1px);
+}
+
+.glow-btn-purple {
+  background: linear-gradient(135deg, #8b5cf6 0%, #6366f1 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 15px -2px rgba(139, 92, 246, 0.35);
+  transition: all 0.2s ease;
+}
+
+.glow-btn-purple:hover {
+  box-shadow: 0 6px 22px 0 rgba(139, 92, 246, 0.55);
+  transform: translateY(-1px);
+}
+
+.glow-badge-must-post {
+  background: linear-gradient(90deg, rgba(255, 69, 58, 0.18) 0%, rgba(255, 122, 0, 0.18) 100%);
+  border: 1px solid rgba(255, 69, 58, 0.45);
+  color: #ff6b4a;
+  animation: pulse-glow 2s infinite ease-in-out;
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 8px rgba(255, 69, 58, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 16px rgba(255, 69, 58, 0.45);
+  }
+}
+
+/* Subtle Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(8, 9, 13, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}

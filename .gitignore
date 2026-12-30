@@ -1,0 +1,63 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.vercel
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Storage & Temporary Files (Keep directories via .gitkeep)
+storage/uploads/*
+!storage/uploads/.gitkeep
+storage/transcripts/*
+!storage/transcripts/.gitkeep
+storage/previews/*
+!storage/previews/.gitkeep
+storage/exports/*
+!storage/exports/.gitkeep
+storage/projects/*
+!storage/projects/.gitkeep
+*.db
+*.sqlite3
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+storage/audio/
+storage/ai_cache/
+storage/tracking_cache/
+storage/music/
+storage/*.db
+scratch/
+*.tsbuildinfo

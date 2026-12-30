@@ -1,0 +1,21 @@
+{
+  "name": "ai-clipper",
+  "version": "1.1.0",
+  "description": "AI-Powered Viral Short-Form Video Clipper for Apple Silicon Macs",
+  "scripts": {
+    "setup": "./scripts/setup.sh",
+    "dev": "./scripts/dev.sh",
+    "build": "./scripts/build.sh",
+    "start": "./scripts/start.sh"
+  },
+  "keywords": [
+    "ai-clipper",
+    "short-form",
+    "apple-silicon",
+    "mlx-whisper",
+    "gemini",
+    "videotoolbox"
+  ],
+  "author": "",
+  "license": "ISC"
+}
